@@ -49,7 +49,7 @@ const ContactForm = () => {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="John Doe"
+                placeholder=""
                 className="w-full px-3 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-yellow-500 focus:ring-2 focus:ring-yellow-200 outline-none transition-all"
               />
             </div>
@@ -63,7 +63,7 @@ const ContactForm = () => {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="john@example.com"
+                placeholder=""
                 className="w-full px-3 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-yellow-500 focus:ring-2 focus:ring-yellow-200 outline-none transition-all"
               />
             </div>
@@ -76,7 +76,7 @@ const ContactForm = () => {
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Tell me about your project or inquiry..."
+                placeholder="Tell me about your issue or inquiry..."
                 rows="4"
                 className="w-full px-3 py-2.5 text-sm rounded-lg border border-slate-300 bg-white focus:border-yellow-500 focus:ring-2 focus:ring-yellow-200 outline-none transition-all resize-none"
               ></textarea>

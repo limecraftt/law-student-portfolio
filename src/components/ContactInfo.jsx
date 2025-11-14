@@ -6,14 +6,14 @@ const ContactInfo = () => {
     {
       icon: <Mail size={22} />,
       label: "Email",
-      value: "your.email@example.com",
-      href: "mailto:your.email@example.com"
+      value: "keithjeff488@gmail.com",
+      href: "keithjeff488@gmail.com"
     },
     {
       icon: <Phone size={22} />,
       label: "Phone",
-      value: "+254 XXX XXX XXX",
-      href: "tel:+254XXXXXXXXX"
+      value: "0759856349",
+      href: "tel:0759856349"
     },
     {
       icon: <MapPin size={22} />,
